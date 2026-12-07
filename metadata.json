@@ -1,0 +1,6 @@
+{
+  "name": "Öğretmen Paneli — Öğrenci Takip",
+  "description": "Öğretmenler için sol panelde hızlı öğrenci takip ve bağlantı erişimi sunan ders ve sınıf yönetim sayfası.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
